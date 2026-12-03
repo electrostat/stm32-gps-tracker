@@ -1,0 +1,9 @@
+# Build directories
+build/
+out/
+CMakePresets.json.user
+
+# VS Code & editor state
+.vscode/settings.json
+.vscode/launch.json
+.DS_Store
